@@ -4,7 +4,7 @@ Have you ever thought that certain areas of Minecraft were lacking in content? I
 
 ### UEs Pages:
 
-* [_"Unexpected Expansions"_ Description](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Description)
+* [_"Unexpected Expansions"_ Development](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Development)
 
 * _"Unexpected Expansions"_ Content
 
