@@ -10,4 +10,4 @@ Have you ever thought that certain areas of Minecraft were lacking in content? I
 
 * _"Unexpected Expansions"_ Releases
 
-© TheBlockyGoat Studios 2025
+© TheBlockyGoat Studios 2025 - All rights reserved.
