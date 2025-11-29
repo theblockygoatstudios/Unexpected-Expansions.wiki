@@ -1,8 +1,8 @@
-* [_"Unexpected Expansions"_ Wiki](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Wiki)
+* ["Unexpected Expansions_ Wiki](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Wiki)
 
-* _"Unexpected Expansions"_ Description
+* ["Unexpected Expansions_ Description](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Description)
 
-* _"Unexpected Expansions"_ Content
+* _Unexpected Expansions_ Content
 
-* _"Unexpected Expansions"_ Releases
+* _Unexpected Expansions_ Releases
 
