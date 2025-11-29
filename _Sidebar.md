@@ -1,4 +1,4 @@
-* _"Unexpected Expansions"_ Wiki
+* [_"Unexpected Expansions"_ Wiki](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Wiki)
 
 * _"Unexpected Expansions"_ Description
 
