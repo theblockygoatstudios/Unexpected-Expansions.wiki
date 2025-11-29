@@ -4,5 +4,5 @@
 
 * _"Unexpected Expansions"_ Content
 
-* _"Unexpected Expansions"_ Release
+* _"Unexpected Expansions"_ Releases
 
