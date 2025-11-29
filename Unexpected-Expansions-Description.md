@@ -12,4 +12,4 @@ The Add-On's V1.1 release would officially enter development on August 29th, 202
 
 ### UEs V1.2 Development
 
-The _Unexpected Expansions_ Add-On's V1.2 update would first enter development on October 4th, 2025, with the addition of updated animations for the Copper Golem, and a first iteration of the Monsrosity, originally known as the Pulsite Golem.
+The _Unexpected Expansions_ Add-On's V1.2 update would first enter development on October 4th, 2025, with the addition of updated animations for the Copper Golem, and a first iteration of the Monsrosity, originally known as the Pulsite Golem, followed by Bamboo Bugs, and the re-implementation of Jade.
