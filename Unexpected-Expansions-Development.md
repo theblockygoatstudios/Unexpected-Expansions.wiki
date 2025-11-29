@@ -1,9 +1,3 @@
-### About _Unexpected Expansions_
-
-_Unexpected Expansions_ is a Minecraft Bedrock Edition Add-On released by TheBlockyGoat Studios on September 9th, 2025. According to its page on Planet Minecraft, it aims to expand the game in ways that "no one would have thought of", hence its name. The project is still being developed, and has currently recieved a total of 4 major releases as of December 12th, 2025.
-
-<img width="900" height="272" alt="Unexpected Expansions Logo  V2 0" src="https://github.com/user-attachments/assets/48f3001e-21a3-4aa4-8035-c4c9e8b521e4" />
-
 ### UEs V1.0 Development
 
 Development on _Unexpected Expansions_ officially began on August 11th, 2025, with the addition of updated animations for the Creaking. Later than month, the content of the _TheBlockyGoat's Heavy Expansion_ Add-On would be implemented into the project, followed by the features from _TheBlockyGoat's Soaring Expansion_, concluding the V1.0 update's development.
