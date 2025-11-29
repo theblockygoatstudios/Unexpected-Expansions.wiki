@@ -4,12 +4,20 @@ _Unexpected Expansions_ is a Minecraft Bedrock Edition Add-On released by TheBlo
 
 <img width="900" height="272" alt="Unexpected Expansions Logo  V2 0" src="https://github.com/user-attachments/assets/48f3001e-21a3-4aa4-8035-c4c9e8b521e4" />
 
-### UEs Pages:
+### UEs Wiki Pages:
 
-* [_"Unexpected Expansions"_ Development](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Development)
+* [_Unexpected Expansions_ Development](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Development)
 
-* _"Unexpected Expansions"_ Content
+* _Unexpected Expansions_ Content
 
-* _"Unexpected Expansions"_ Releases
+* _Unexpected Expansions_ Releases
+
+### UEs Links:
+
+* [_Unexpected Expansions_ Planet Minecraft Page](https://www.planetminecraft.com/mod/unexpected-expansions-bedrock-add-on/)
+
+* [_Unexpected Expansions_ Youtube Playlist (Spotlights)](https://www.youtube.com/playlist?list=PLbpRzNnt8qvsWuVDz9S-fEe0R27AYafDq)
+
+* [_Unexpected Expansions_ Youtube Playlist (Soundtrack)](https://www.youtube.com/playlist?list=PLbpRzNnt8qvvyLen8mfYlbRRSegkLUU5e)
 
 © TheBlockyGoat Studios 2025 - All rights reserved.
