@@ -16,8 +16,6 @@ _Unexpected Expansions_ is a Minecraft Bedrock Edition Add-On released by TheBlo
 
 * [_Unexpected Expansions_ Planet Minecraft Page](https://www.planetminecraft.com/mod/unexpected-expansions-bedrock-add-on/)
 
-* [_Unexpected Expansions_ Spotlight Playlist](https://www.youtube.com/playlist?list=PLbpRzNnt8qvsWuVDz9S-fEe0R27AYafDq)
-
-* [_Unexpected Expansions_ Soundtrack Playlist](https://www.youtube.com/playlist?list=PLbpRzNnt8qvvyLen8mfYlbRRSegkLUU5e)
+* [_Unexpected Expansions_ Youtube Playlist](https://www.youtube.com/playlist?list=PLbpRzNnt8qvsWuVDz9S-fEe0R27AYafDq)
 
 © TheBlockyGoat Studios 2025 - All rights reserved.
