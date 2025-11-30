@@ -87,3 +87,5 @@ The V1.0 update of _Unexpected Expansions_ released on September 9th, 2025. It m
 * _Blue Nocturne_ Music Disc
 
 * _Animus Gardinus_ Music Disc
+
+* Updated Creaking Visuals
