@@ -47,3 +47,7 @@ The V1.1 update of _Unexpected Expansions_, known as Clouds & Isles, released on
 * Ruined Arches
 
 * Ruined Frames
+
+### Miscellanous content added in UEs V1.1
+
+* Updated Enderman Visuals
