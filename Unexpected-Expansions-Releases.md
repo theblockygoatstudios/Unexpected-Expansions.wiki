@@ -6,4 +6,4 @@
 
 * 11/11/2025 - [V1.2: Jungles of Jade](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-V1.2:-Jungles-of-Jade)
 
-* 12/12/2025 - V1.3: Creaking Caverns
+* 12/12/2025 - [V1.3: Creaking Caverns](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-V1.3:-Creaking-Caverns)
