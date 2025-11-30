@@ -2,6 +2,8 @@
 
 Released on September 9th, the V1.0 update of _Unexpected Expansions_ is the Add-On's first major release. It merges the content of the TBGHE & TBGSE Add-Ons, and adds a new Expansion for the Pale Garden, which includes four blocks, four items, and two mobs. Furthermore, the project's initial release adds three Music Discs, all composed by Mommyplier.
 
+<img width="900" height="506" alt="Unexpected Expansions V1 0 - Official Artwork  Large - 2" src="https://github.com/user-attachments/assets/ac3ff74e-e6af-404d-85a1-59ad44d7c160" />
+
 ### New blocks added in UEs V1.0
 
 * Pulsite Cluster
@@ -85,5 +87,3 @@ Released on September 9th, the V1.0 update of _Unexpected Expansions_ is the Add
 * _Blue Nocturne_ Music Disc
 
 * _Animus Gardinus_ Music Disc
-
-<img width="900" height="506" alt="Unexpected Expansions V1 0 - Official Artwork  Large - 2" src="https://github.com/user-attachments/assets/ac3ff74e-e6af-404d-85a1-59ad44d7c160" />
