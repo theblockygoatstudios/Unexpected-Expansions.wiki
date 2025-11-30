@@ -72,9 +72,9 @@ The V1.0 release of _Unexpected Expansions_ is the first update to be released f
 
 * _Leaks_ Music Disc Fragment
 
-* "Leaks_ Music Disc
+* _Leaks_ Music Disc
 
-* _Blue Nocturne" Music Disc
+* _Blue Nocturne_ Music Disc
 
 * _Animus Gardinus_ Music Disc
 
