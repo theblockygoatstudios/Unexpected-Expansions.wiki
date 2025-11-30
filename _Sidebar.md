@@ -4,5 +4,5 @@
 
 * _Unexpected Expansions_ Content
 
-* _Unexpected Expansions_ Releases
+* [_Unexpected Expansions_ Releases](https://github.com/theblockygoatstudios/Unexpected-Expansions/wiki/Unexpected-Expansions-Releases)
 
